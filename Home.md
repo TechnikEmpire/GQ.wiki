@@ -1,5 +1,3 @@
-This is just a place where I'm going to post some useful little tidbits of information that may assist you in using GQ.
-
 ###Initial Setup - Windows  
 The GQ MSVC project builds GQ as a static library. Since GQ is a selector engine for Gumbo Parser, naturally, Gumbo Parser needs to be compiled and placed where GQ is expecting to find it. Note that if you already have a compiled DLL of Gumbo Parser present on your machine, you can simply edit the linker input and inclusion paths of the MSVC project to point to your version. If you do not already have a precompiled shared version of Gumbo Parser, then do the following:
 
@@ -14,6 +12,9 @@ The GQ MSVC project builds GQ as a static library. Since GQ is a selector engine
     - `build-gumbo-parser-msvc-release-x86.bat gumbo-parser-0.10.1`  
 
  4. If you followed these steps correctly, lib and include folders for each compiled version will have been created in `GQ_PATH\deps\gumbo-parser\msvc\CONFIGURATION_NAME`. The GQ project file(s) expect to find Gumbo Parser at these locations by default. You should be able to build and use GQ now.
+
+###Initial Setup - Linux  
+TODO - Presently, there are no scripts or project files for building under Linux.
 
 ###Debugging Selectors  
 Selectors can get extremely complicated and it may not always be clear exactly what is happening internally when a selector is being built. Knowing this can really help visualize how your selector is being interpreted and therefore how it's actually functioning, not how you intended it to function.
