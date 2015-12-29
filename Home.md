@@ -17,6 +17,4 @@ The GQ MSVC project builds GQ as a static library. Since GQ is a selector engine
 TODO - Presently, there are no scripts or project files for building under Linux.
 
 ###Debugging Selectors  
-Selectors can get extremely complicated and it may not always be clear exactly what is happening internally when a selector is being built. Knowing this can really help visualize how your selector is being interpreted and therefore how it's actually functioning, not how you intended it to function.
-
-If you build GQ in `Debug` mode, and add the preprocessor definition `GQ_VERBOSE_DEBUG_NFO` during that built, the `Selector` class will include `iostream` and it and every selector subclass will print information about their construction and operation to the console. This information can not only help in debugging selectors, bug debugging changes/additions to GQ itself. Note that this will generate ***a lot*** of output.
+It can be pretty handy to see verbose output from GQ for debugging selectors, engine issues, and just plain seeing what's going on under the hood. If you build GQ in Debug and add `GQ_VERBOSE_DEBUG_NFO` to your preprocessor definitions, GQ will generate ***lots*** of console output, detailing nearly every single significant event at various stages of the program. Be advised that this will be a lot of text, so piping it to a file or something similar is recommended.
